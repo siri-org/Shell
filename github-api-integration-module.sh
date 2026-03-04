@@ -35,7 +35,7 @@ last_page=`curl -s -I "https://api.github.com${GITHUB_API_REST}" -H "${GITHUB_AP
 
 # does this result use pagination?
 if [ -z "$last_page" ]; then
-    # no - this result has only one page
+    # no - this result has only one
     rest_call "https://api.github.com${GITHUB_API_REST}"
 else
 
